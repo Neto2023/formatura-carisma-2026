@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:formatura-carisma-intensivo-2026@neto2023.github.io
-DTSTAMP:20261120T120000Z
-SEQUENCE:1
-DTSTART:20261206T130000Z
-DTEND:20261206T160000Z
+DTSTAMP:20261205T230000Z
+SEQUENCE:2
+DTSTART:20261206T120000Z
+DTEND:20261206T150000Z
 SUMMARY:Formatura Carisma Intensivo 2026
-LOCATION:Igreja Batista da Lagoinha Marabá\, Rodovia Transamazônica\, km 
- 5\, em frente ao Supermercado Líder\, Marabá\, PA
+LOCATION:Igreja Batista da Lagoinha Marabá\, BR-230\, Km 05\, Distrito 
+ Industrial\, Nova Marabá\, PA
 DESCRIPTION:Cerimônia de formatura da turma Carisma Intensivo 2026.\nhttps
  ://neto2023.github.io/formatura-carisma-2026/save-the-date/
 URL:https://neto2023.github.io/formatura-carisma-2026/save-the-date/
