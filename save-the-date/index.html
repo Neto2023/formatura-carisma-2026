@@ -87,6 +87,20 @@ h2{font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:
 footer{max-width:720px;margin:0 auto;padding:0 16px 44px;text-align:center;color:var(--muted);font-size:15px}
 footer p{margin:0}
 footer b{font-family:var(--display);color:var(--accent)}
+/* Galeria da turma: carrossel com rolagem nativa (dedo ou mouse), setas, bolinhas e troca automática que para ao tocar */
+.galeria h2{margin:0 0 6px}
+.galeria .sub-g{margin:0 0 12px;color:var(--muted);font-size:15px}
+.trilho{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;border-radius:14px}
+.trilho::-webkit-scrollbar{display:none}
+.slide{flex:0 0 78%;scroll-snap-align:center;margin:0;border-radius:14px;overflow:hidden;background:#EFE7E2;aspect-ratio:2/3}
+.slide img{display:block;width:100%;height:100%;object-fit:cover}
+@media (min-width:640px){.slide{flex-basis:calc((100% - 20px)/3)}}
+.g-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.g-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--accent);background:var(--surface);color:var(--accent);font:700 20px var(--display);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.g-btn:disabled{opacity:.35;cursor:default}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;flex:1}
+.dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.dot[aria-current="true"]{background:var(--accent);transform:scale(1.25)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .band :focus-visible{outline-color:var(--band-ink)}
@@ -144,6 +158,36 @@ footer b{font-family:var(--display);color:var(--accent)}
       <p class="tn"><b id="tc-nome"></b><span class="orig" id="tc-orig"></span></p>
       <p id="tc-sig"></p>
       <p class="vers" id="tc-vers"></p>
+    </section>
+
+    <section class="galeria" id="galeria" aria-roledescription="carrossel" aria-labelledby="t-galeria">
+      <h2 id="t-galeria">Turma Zoé</h2>
+      <p class="sub-g">Os formandos da turma Carisma Intensivo 2026. Deslize para ver todos.</p>
+      <div class="trilho" id="trilho" tabindex="0" aria-live="off">
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="1 de 18"><img src="galeria/zoe-01.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 1 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="2 de 18"><img src="galeria/zoe-02.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 2 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="3 de 18"><img src="galeria/zoe-03.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 3 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="4 de 18"><img src="galeria/zoe-04.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 4 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="5 de 18"><img src="galeria/zoe-05.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 5 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="6 de 18"><img src="galeria/zoe-06.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 6 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="7 de 18"><img src="galeria/zoe-07.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 7 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="8 de 18"><img src="galeria/zoe-08.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 8 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="9 de 18"><img src="galeria/zoe-09.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 9 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="10 de 18"><img src="galeria/zoe-10.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 10 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="11 de 18"><img src="galeria/zoe-11.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 11 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="12 de 18"><img src="galeria/zoe-12.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 12 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="13 de 18"><img src="galeria/zoe-13.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 13 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="14 de 18"><img src="galeria/zoe-14.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 14 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="15 de 18"><img src="galeria/zoe-15.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 15 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="16 de 18"><img src="galeria/zoe-16.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 16 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="17 de 18"><img src="galeria/zoe-17.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 17 de 18"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="18 de 18"><img src="galeria/zoe-18.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 18 de 18"></figure>
+      </div>
+      <div class="g-ctrl">
+        <button class="g-btn" type="button" id="g-ant" aria-label="Foto anterior">‹</button>
+        <div class="dots" id="dots" role="group" aria-label="Escolher foto"></div>
+        <button class="g-btn" type="button" id="g-prox" aria-label="Próxima foto">›</button>
+      </div>
     </section>
   </div>
 </main>
@@ -204,6 +248,43 @@ footer b{font-family:var(--display);color:var(--accent)}
     if (navigator.share){ navigator.share({title: document.title, text: TEXTO, url: LINK}).catch(function(){}); return; }
     window.open('https://wa.me/?text=' + encodeURIComponent(TEXTO + ' ' + LINK), '_blank', 'noopener');
   });
+})();
+// Galeria: setas, bolinhas e troca automática a cada 4 s; para de vez quando a pessoa interage
+(function(){
+  var trilho = document.getElementById('trilho'); if (!trilho) return;
+  var slides = trilho.querySelectorAll('.slide'), dots = document.getElementById('dots');
+  var ant = document.getElementById('g-ant'), prox = document.getElementById('g-prox');
+  var reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(_, i){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'dot';
+    b.setAttribute('aria-label', 'Foto ' + (i + 1)); b.addEventListener('click', function(){ parar(); ir(i); });
+    dots.appendChild(b);
+  });
+  function atual(){
+    var c = trilho.scrollLeft + trilho.clientWidth / 2, melhor = 0, dist = Infinity;
+    slides.forEach(function(s, i){ var d = Math.abs(s.offsetLeft - trilho.offsetLeft + s.offsetWidth / 2 - c); if (d < dist){ dist = d; melhor = i; } });
+    return melhor;
+  }
+  function ir(i){
+    i = (i + slides.length) % slides.length;
+    var s = slides[i];
+    trilho.scrollTo({left: s.offsetLeft - trilho.offsetLeft - (trilho.clientWidth - s.offsetWidth) / 2, behavior: reduzir ? 'auto' : 'smooth'});
+  }
+  function marcar(){
+    var i = atual();
+    dots.querySelectorAll('.dot').forEach(function(d, j){ d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+  }
+  var t; trilho.addEventListener('scroll', function(){ clearTimeout(t); t = setTimeout(marcar, 80); }, {passive: true});
+  ant.addEventListener('click', function(){ parar(); ir(atual() - 1); });
+  prox.addEventListener('click', function(){ parar(); ir(atual() + 1); });
+  trilho.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight'){ e.preventDefault(); parar(); ir(atual() + 1); }
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); parar(); ir(atual() - 1); }
+  });
+  var auto = reduzir ? null : setInterval(function(){ if (!document.hidden) ir(atual() + 1); }, 4000);
+  function parar(){ if (auto){ clearInterval(auto); auto = null; } }
+  ['pointerdown', 'touchstart', 'wheel', 'focusin'].forEach(function(ev){ trilho.addEventListener(ev, parar, {passive: true}); });
+  marcar();
 })();
 </script>
 </body>
