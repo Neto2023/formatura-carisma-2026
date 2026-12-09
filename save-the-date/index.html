@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#681111">
-<title>Save the date · Formatura Carisma 2026</title>
-<meta name="description" content="Formatura Carisma Intensivo 2026: domingo, 6 de dezembro, às 9h, na Igreja Batista da Lagoinha Marabá.">
+<title>Formados! · Formatura Carisma 2026</title>
+<meta name="description" content="Turma Zoé, Carisma Intensivo 2026: fotos da formatura de 6 de dezembro, na Igreja Batista da Lagoinha Marabá.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://neto2023.github.io/formatura-carisma-2026/save-the-date/">
-<meta property="og:title" content="Save the date: Formatura Carisma Intensivo 2026">
-<meta property="og:description" content="Domingo, 6 de dezembro de 2026, às 9h, na Igreja Batista da Lagoinha Marabá.">
-<meta property="og:image" content="https://neto2023.github.io/formatura-carisma-2026/save-the-date/og-v5.png">
+<meta property="og:title" content="Formados! Turma Zoé · Carisma Intensivo 2026">
+<meta property="og:description" content="Veja os momentos da formatura de 6 de dezembro de 2026 e baixe todas as fotos.">
+<meta property="og:image" content="https://neto2023.github.io/formatura-carisma-2026/save-the-date/og-v6.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Turma Zoé reunida com a camiseta da turma. Formatura Carisma Intensivo 2026, domingo, 6 de dezembro, às 9h, na Igreja Batista da Lagoinha Marabá">
+<meta property="og:image:alt" content="Formandos jogam os capelos para o alto. Formados! Turma Zoé, Carisma Intensivo 2026">
 <meta name="twitter:card" content="summary_large_image">
 <!-- A página tem foto da turma: circula pelo WhatsApp, mas fica fora dos buscadores -->
 <meta name="robots" content="noindex">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap">
 <style>
-/* Save the date: faixa vinho com a data em destaque, contagem regressiva, quando e onde. Fundo sempre branco, sem modo escuro. */
+/* Página de lembrança da formatura: faixa vinho com "Formados!", fotos da cerimônia, nome da turma e retratos. Fundo sempre branco, sem modo escuro. */
 [hidden]{display:none !important}
 :root{
   --bg:#FFFFFF; --surface:#FFFFFF; --fg:#2B1717; --muted:#6F5E5A; --line:#E4DED2;
@@ -101,6 +101,13 @@ footer b{font-family:var(--display);color:var(--accent)}
 .dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;flex:1}
 .dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
 .dot[aria-current="true"]{background:var(--accent);transform:scale(1.25)}
+/* Fotos da cerimônia: altura fixa e largura conforme a foto (horizontal 3:2, vertical 2:3) */
+.cer .slide{flex:0 0 auto;height:clamp(210px,58vw,400px);aspect-ratio:3/2}
+.cer .slide.v{aspect-ratio:2/3}
+.cer .acoes{margin-top:16px}
+.cer .mini{margin-top:10px}
+.obrigado{margin:0;text-align:center;font-family:var(--display);font-weight:300;font-size:clamp(17px,4.6vw,21px);letter-spacing:.02em}
+.gratidao p{margin:0;font-size:17px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .band :focus-visible{outline-color:var(--band-ink)}
@@ -116,41 +123,60 @@ footer b{font-family:var(--display);color:var(--accent)}
     <img src="foto-turma-zoe-original-900.jpg" srcset="foto-turma-zoe-original-900.jpg 900w, foto-turma-zoe-original-1800.jpg 1800w" sizes="(min-width: 1200px) 1200px, 100vw" width="1800" height="780" fetchpriority="high" alt="A turma Carisma Intensivo 2026 reunida ao ar livre, todos de preto com a camiseta dourada da turma Zoé.">
   </figure>
   <div class="band-in">
-    <p class="eyebrow">Save the date</p>
-    <h1>Formatura Carisma Intensivo 2026</h1>
-    <p class="turma" id="turma-linha">O nome da turma será anunciado em 1º de novembro.</p>
-    <div class="data" role="img" aria-label="Domingo, 6 de dezembro de 2026, às 9h">
+    <p class="eyebrow">Carisma Intensivo 2026</p>
+    <h1>Formados!</h1>
+    <p class="turma" id="turma-linha">Formatura Carisma Intensivo 2026</p>
+    <div class="data" role="img" aria-label="Domingo, 6 de dezembro de 2026">
       <span class="lado">Domingo</span><span class="dia">06</span><span class="lado">Dez 2026</span>
     </div>
-    <p class="hora" aria-hidden="true">às 9h</p>
-    <p class="nova">Nova data: a cerimônia passou para domingo, 6 de dezembro, às 9h.</p>
+    <p class="obrigado">Obrigado por celebrar conosco.</p>
   </div></header>
 
   <div class="wrap">
-    <section aria-labelledby="t-contagem">
-      <h2 id="t-contagem">Contagem regressiva</h2>
-      <p class="estado" id="estado" hidden></p>
-      <div class="contagem" id="contagem" aria-hidden="true">
-        <div class="cell"><span class="num" id="c-d">00</span><span class="lbl" id="l-d">dias</span></div>
-        <div class="cell"><span class="num" id="c-h">00</span><span class="lbl" id="l-h">horas</span></div>
-        <div class="cell"><span class="num" id="c-m">00</span><span class="lbl">min</span></div>
-        <div class="cell"><span class="num" id="c-s">00</span><span class="lbl">seg</span></div>
+    <section class="galeria cer" id="fotos" data-auto aria-roledescription="carrossel" aria-labelledby="t-fotos">
+      <h2 id="t-fotos">Fotos da formatura</h2>
+      <p class="sub-g">Alguns momentos da cerimônia de 6 de dezembro. Deslize para ver.</p>
+      <div class="trilho" tabindex="0" aria-live="off">
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="1 de 24"><img src="fotos-formatura/formatura-01.jpg" width="1200" height="800" loading="eager" decoding="async" alt="Formandas de beca e capelo reunidas antes da cerimônia"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="2 de 24"><img src="fotos-formatura/formatura-02.jpg" width="800" height="1200" loading="eager" decoding="async" alt="Entrada dos formandos pelo corredor do templo"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="3 de 24"><img src="fotos-formatura/formatura-03.jpg" width="1200" height="800" loading="eager" decoding="async" alt="Formandos em louvor, de mãos levantadas"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="4 de 24"><img src="fotos-formatura/formatura-04.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formandos levantam as mãos durante o louvor"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="5 de 24"><img src="fotos-formatura/formatura-05.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Apresentadoras aplaudem no palco"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="6 de 24"><img src="fotos-formatura/formatura-06.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formandos com a mão no peito durante o hino"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="7 de 24"><img src="fotos-formatura/formatura-07.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Mensagem ao púlpito, diante do painel da formatura"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="8 de 24"><img src="fotos-formatura/formatura-08.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Ministração no palco da formatura"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="9 de 24"><img src="fotos-formatura/formatura-09.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Formandos sentados acompanham a cerimônia"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="10 de 24"><img src="fotos-formatura/formatura-10.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Formando fala ao púlpito"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="11 de 24"><img src="fotos-formatura/formatura-11.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formando discursa ao microfone"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="12 de 24"><img src="fotos-formatura/formatura-12.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formanda recebe homenagem no palco"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="13 de 24"><img src="fotos-formatura/formatura-13.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Abraço emocionado no palco"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="14 de 24"><img src="fotos-formatura/formatura-14.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formando recebe homenagem no palco"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="15 de 24"><img src="fotos-formatura/formatura-15.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Pequena formanda fala ao microfone"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="16 de 24"><img src="fotos-formatura/formatura-16.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formandos mirins estendem a mão durante o juramento"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="17 de 24"><img src="fotos-formatura/formatura-17.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Juramento dos formandos, de braços estendidos"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="18 de 24"><img src="fotos-formatura/formatura-18.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formanda conduz o juramento ao microfone"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="19 de 24"><img src="fotos-formatura/formatura-19.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Turma de braços estendidos durante o juramento"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="20 de 24"><img src="fotos-formatura/formatura-20.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Formandos no palco com os canudos"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="21 de 24"><img src="fotos-formatura/formatura-21.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Lançamento dos capelos"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="22 de 24"><img src="fotos-formatura/formatura-22.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Capelos no ar e muita festa"></figure>
+        <figure class="slide" role="group" aria-roledescription="foto" aria-label="23 de 24"><img src="fotos-formatura/formatura-23.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Celebração da turma depois do lançamento dos capelos"></figure>
+        <figure class="slide v" role="group" aria-roledescription="foto" aria-label="24 de 24"><img src="fotos-formatura/formatura-24.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Pequeno formando dança no palco com o canudo"></figure>
       </div>
-      <p class="sr" id="contagem-texto"></p>
-    </section>
-
-    <section class="info" aria-labelledby="t-info">
-      <h2 id="t-info">Quando e onde</h2>
-      <dl>
-        <div><dt>Quando</dt><dd><b>Domingo, 6 de dezembro de 2026</b>, às 9h</dd></div>
-        <div><dt>Onde</dt><dd><b>Igreja Batista da Lagoinha Marabá</b><br>BR-230, Km 05, Distrito Industrial, Nova Marabá, PA</dd></div>
-      </dl>
+      <div class="g-ctrl">
+        <button class="g-btn g-ant" type="button" aria-label="Foto anterior">‹</button>
+        <div class="dots" role="group" aria-label="Escolher foto"></div>
+        <button class="g-btn g-prox" type="button" aria-label="Próxima foto">›</button>
+      </div>
       <div class="acoes">
-        <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Formatura%20Carisma%20Intensivo%202026&amp;dates=20261206T120000Z/20261206T150000Z&amp;details=Cerim%C3%B4nia%20de%20formatura%20da%20turma%20Carisma%20Intensivo%202026.%0Ahttps%3A%2F%2Fneto2023.github.io%2Fformatura-carisma-2026%2Fsave-the-date%2F&amp;location=Igreja%20Batista%20da%20Lagoinha%20Marab%C3%A1%2C%20BR-230%2C%20Km%2005%2C%20Distrito%20Industrial%2C%20Nova%20Marab%C3%A1%2C%20PA&amp;ctz=America/Belem" target="_blank" rel="noopener">Adicionar à agenda</a>
-        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Igreja%20Batista%20da%20Lagoinha%2C%20BR-230%2C%20Km%2005%2C%20Distrito%20Industrial%2C%20Nova%20Marab%C3%A1%2C%20PA" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" href="https://drive.google.com/drive/folders/1ePLZ5sq1Rt0Kk_mNQSUF7iYpxkyDS4Ic" target="_blank" rel="noopener">Ver todas as fotos</a>
         <button class="btn ghost" type="button" id="compartilhar">Compartilhar</button>
       </div>
-      <p class="mini">No iPhone ou no Outlook: <a href="formatura-carisma-2026.ics" download>baixar o evento para a agenda</a>.</p>
+      <p class="mini">As 869 fotos da cerimônia estão numa pasta do Google Drive, em alta resolução, prontas para baixar.</p>
+    </section>
+
+    <section class="info gratidao" aria-labelledby="t-gratidao">
+      <h2 id="t-gratidao">Gratidão</h2>
+      <p>No domingo, 6 de dezembro de 2026, na Igreja Batista da Lagoinha Marabá, celebramos a formatura da turma Carisma Intensivo 2026. Obrigado a cada família, professor e amigo que esteve conosco.</p>
     </section>
 
     <section class="turma-card" id="turma-card" aria-labelledby="t-turma" hidden>
@@ -163,7 +189,7 @@ footer b{font-family:var(--display);color:var(--accent)}
     <section class="galeria" id="galeria" aria-roledescription="carrossel" aria-labelledby="t-galeria">
       <h2 id="t-galeria">Turma Zoé</h2>
       <p class="sub-g">Os formandos da turma Carisma Intensivo 2026. Deslize para ver todos.</p>
-      <div class="trilho" id="trilho" tabindex="0" aria-live="off">
+      <div class="trilho" tabindex="0" aria-live="off">
         <figure class="slide" role="group" aria-roledescription="foto" aria-label="1 de 21"><img src="galeria/zoe-01.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 1 de 21"></figure>
         <figure class="slide" role="group" aria-roledescription="foto" aria-label="2 de 21"><img src="galeria/zoe-02.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 2 de 21"></figure>
         <figure class="slide" role="group" aria-roledescription="foto" aria-label="3 de 21"><img src="galeria/zoe-03.jpg" width="720" height="1080" loading="eager" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 3 de 21"></figure>
@@ -187,9 +213,9 @@ footer b{font-family:var(--display);color:var(--accent)}
         <figure class="slide" role="group" aria-roledescription="foto" aria-label="21 de 21"><img src="galeria/zoe-21.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Formando da turma Zoé com a camiseta da turma, foto 21 de 21"></figure>
       </div>
       <div class="g-ctrl">
-        <button class="g-btn" type="button" id="g-ant" aria-label="Foto anterior">‹</button>
-        <div class="dots" id="dots" role="group" aria-label="Escolher foto"></div>
-        <button class="g-btn" type="button" id="g-prox" aria-label="Próxima foto">›</button>
+        <button class="g-btn g-ant" type="button" aria-label="Foto anterior">‹</button>
+        <div class="dots" role="group" aria-label="Escolher foto"></div>
+        <button class="g-btn g-prox" type="button" aria-label="Próxima foto">›</button>
       </div>
     </section>
   </div>
@@ -198,15 +224,10 @@ footer b{font-family:var(--display);color:var(--accent)}
 
 <script>
 (function(){
-  // Cerimônia em 6/12/2026, às 9h no horário de Belém (UTC-3), conforme o convite oficial. Data anterior, adiada: 5/12, às 19h.
-  var INICIO = new Date('2026-12-06T09:00:00-03:00').getTime();
-  var DIA = new Date('2026-12-06T00:00:00-03:00').getTime();
-  var DIA_SEGUINTE = new Date('2026-12-07T00:00:00-03:00').getTime();
-  // Depois da apuração de 31/10, preencher com o nome vencedor, copiando os dados da lista NOMES do formulário (../index.html).
-  // Exemplo: {n:"Kairós", o:"καιρός", l:"Grego", m:"O tempo oportuno, o tempo de Deus.", v:"Gl 6:9: “a seu tempo ceifaremos, se não desfalecermos.”"}
+  // Formatura realizada em 6/12/2026, às 9h, na Igreja Batista da Lagoinha Marabá. A página virou lembrança: sem contagem, com as fotos.
   var TURMA = {n:"Zoé", o:"ζωή", l:"Grego", m:"Vida, a vida que vem de Deus.", v:"Jo 10:10: “eu vim para que tenham vida e a tenham com abundância.”"};
   var LINK = 'https://neto2023.github.io/formatura-carisma-2026/save-the-date/';
-  var TEXTO = 'Save the date! Nova data da Formatura Carisma Intensivo 2026: domingo, 6 de dezembro, às 9h, na Igreja Batista da Lagoinha Marabá.';
+  var TEXTO = 'Formados! Veja as fotos da formatura da turma Zoé, Carisma Intensivo 2026.';
   var $ = function(id){ return document.getElementById(id); };
 
   if (TURMA) {
@@ -222,41 +243,16 @@ footer b{font-family:var(--display);color:var(--accent)}
     $('turma-card').hidden = false;
   }
 
-  // Contagem regressiva
-  function dois(n){ return (n < 10 ? '0' : '') + n; }
-  function plural(n, um, varios){ return n + ' ' + (n === 1 ? um : varios); }
-  function mensagem(txt){
-    $('contagem').hidden = true; $('t-contagem').hidden = true;
-    $('estado').hidden = false; $('estado').textContent = txt; $('contagem-texto').textContent = '';
-  }
-  var anunciado = '';
-  function tick(){
-    var agora = Date.now();
-    if (agora >= DIA_SEGUINTE){ mensagem('Formados! Obrigado por celebrar conosco.'); return; }
-    if (agora >= INICIO){ mensagem('A cerimônia começou. Que alegria celebrar com você!'); setTimeout(tick, 60000); return; }
-    var s = Math.floor((INICIO - agora) / 1000);
-    var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
-    $('c-d').textContent = dois(d); $('c-h').textContent = dois(h); $('c-m').textContent = dois(m); $('c-s').textContent = dois(s % 60);
-    $('l-d').textContent = d === 1 ? 'dia' : 'dias'; $('l-h').textContent = h === 1 ? 'hora' : 'horas';
-    var hoje = agora >= DIA;
-    $('estado').hidden = !hoje; if (hoje) $('estado').textContent = 'É hoje!';
-    // Leitor de tela: frase atualizada a cada minuto, sem anunciar os segundos
-    var frase = 'Faltam ' + (d ? plural(d, 'dia', 'dias') + ', ' : '') + plural(h, 'hora', 'horas') + ' e ' + plural(m, 'minuto', 'minutos') + ' para a formatura.';
-    if (frase !== anunciado){ $('contagem-texto').textContent = frase; anunciado = frase; }
-    setTimeout(tick, 1000 - agora % 1000 + 20);
-  }
-  tick();
-
   $('compartilhar').addEventListener('click', function(){
     if (navigator.share){ navigator.share({title: document.title, text: TEXTO, url: LINK}).catch(function(){}); return; }
     window.open('https://wa.me/?text=' + encodeURIComponent(TEXTO + ' ' + LINK), '_blank', 'noopener');
   });
 })();
-// Galeria: setas, bolinhas e troca automática a cada 4 s; para de vez quando a pessoa interage
-(function(){
-  var trilho = document.getElementById('trilho'); if (!trilho) return;
-  var slides = trilho.querySelectorAll('.slide'), dots = document.getElementById('dots');
-  var ant = document.getElementById('g-ant'), prox = document.getElementById('g-prox');
+// Carrosséis: setas, bolinhas e, onde há data-auto, troca automática a cada 4 s que para de vez quando a pessoa interage
+document.querySelectorAll('.galeria').forEach(function(sec){
+  var trilho = sec.querySelector('.trilho'); if (!trilho) return;
+  var slides = trilho.querySelectorAll('.slide'), dots = sec.querySelector('.dots');
+  var ant = sec.querySelector('.g-ant'), prox = sec.querySelector('.g-prox');
   var reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   slides.forEach(function(_, i){
     var b = document.createElement('button'); b.type = 'button'; b.className = 'dot';
@@ -284,11 +280,11 @@ footer b{font-family:var(--display);color:var(--accent)}
     if (e.key === 'ArrowRight'){ e.preventDefault(); parar(); ir(atual() + 1); }
     if (e.key === 'ArrowLeft'){ e.preventDefault(); parar(); ir(atual() - 1); }
   });
-  var auto = reduzir ? null : setInterval(function(){ if (!document.hidden) ir(atual() + 1); }, 4000);
+  var auto = (reduzir || !sec.hasAttribute('data-auto')) ? null : setInterval(function(){ if (!document.hidden) ir(atual() + 1); }, 4000);
   function parar(){ if (auto){ clearInterval(auto); auto = null; } }
   ['pointerdown', 'touchstart', 'wheel', 'focusin'].forEach(function(ev){ trilho.addEventListener(ev, parar, {passive: true}); });
   marcar();
-})();
+});
 </script>
 </body>
 </html>
